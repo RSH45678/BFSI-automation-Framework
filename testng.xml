@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="BFSI Automation Suite">
+
+    <test name="Guru99 Banking Tests">
+
+        <classes>
+
+            <class name="tests.LoginTest"/>
+
+            <class name="tests.EditAccountTest"/>
+
+            <class name="tests.DepositTest"/>
+
+            <class name="tests.BalanceEnquiryTest"/>
+
+            <class name="tests.LogoutTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
